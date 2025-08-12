@@ -1,0 +1,7 @@
+Name: Charishma
+Gender: Female
+College: Aditya Degree College
+Course: BCA
+SUC No: 2358250153
+Sec: 04
+Roll no: 03
